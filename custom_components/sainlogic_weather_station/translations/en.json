@@ -1,0 +1,40 @@
+{
+  "title": "Sainlogic Weather Station",
+  "config": {
+    "abort": {
+      "already_configured": "This station is already configured.",
+      "reconfigure_successful": "Weather station settings updated successfully."
+    },
+    "error": {
+      "password_required": "Password is required.",
+      "station_id_required": "Station ID is required.",
+      "station_id_mismatch": "Station ID cannot be changed during reconfiguration."
+    },
+    "step": {
+      "user": {
+        "title": "Add Sainlogic Weather Station",
+        "description": "Configure the station ID and password used by the station's push upload. Optionally apply a barometric pressure calibration offset to the station's sea-level corrected pressure, optionally mirror accepted uploads to Weather Underground using the same station credentials, and optionally provide a Weather Underground API key to add a 5-day forecast to the weather entity.",
+        "data": {
+          "name": "Name",
+          "station_id": "Station ID",
+          "password": "Password",
+          "barometric_pressure_offset": "Barometric pressure calibration offset (inHg)",
+          "forward_to_wunderground": "Also send uploads to Weather Underground",
+          "wunderground_api_key": "Weather Underground forecast API key"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Sainlogic Weather Station",
+        "description": "Update the local station ID, password, optional barometric pressure calibration offset, optional Weather Underground mirroring, and optional Weather Underground forecast API key for this existing station.",
+        "data": {
+          "name": "Name",
+          "station_id": "Station ID",
+          "password": "Password",
+          "barometric_pressure_offset": "Barometric pressure calibration offset (inHg)",
+          "forward_to_wunderground": "Also send uploads to Weather Underground",
+          "wunderground_api_key": "Weather Underground forecast API key"
+        }
+      }
+    }
+  }
+}
