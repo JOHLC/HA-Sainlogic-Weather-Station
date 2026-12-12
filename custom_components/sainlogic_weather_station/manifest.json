@@ -1,10 +1,15 @@
 {
   "domain": "sainlogic_weather_station",
   "name": "Sainlogic Weather Station",
+  "categories": ["weather_alerts"],
+  "codeowners": ["@JOHLC"],
   "config_flow": true,
   "dependencies": ["http"],
+  "documentation": "https://github.com/JOHLC/HA-Sainlogic-Weather-Station#readme",
+  "integration_type": "device",
   "iot_class": "local_push",
+  "issue_tracker": "https://github.com/JOHLC/HA-Sainlogic-Weather-Station/issues",
   "loggers": ["custom_components.sainlogic_weather_station"],
   "requirements": [],
-  "version": "0.3.1"
+  "version": "0.3.2"
 }

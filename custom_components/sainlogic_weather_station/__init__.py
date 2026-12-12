@@ -4,6 +4,7 @@ from typing import Any
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
+from homeassistant.helpers import config_validation as cv
 
 from .const import (
     CONF_STATION_ID,
@@ -15,6 +16,8 @@ from .const import (
 )
 from .coordinator import SainlogicWeatherStationCoordinator, normalize_station_id
 from .views import WeatherStationUpdateView
+
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
 
 def _get_domain_data(hass: HomeAssistant) -> dict[str, Any]:
